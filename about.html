@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>À propos - JCI Sidi Hassine</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" href="images/logo.jpg" type="image/jpg">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/about.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="index.html"><img src="images/JCI.png" alt="JCI Logo"></a>
+        <button id="menu-toggle" class="menu-toggle">
+            <i class="fas fa-bars"></i>
+        </button>
+        <div class="navigation">
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link"><strong>Accueil</strong></a></li>
+                <li><a href="about.html" class="nav-link"><strong>À propos</strong></a></li>
+                <li><a href="equipe.html" class="nav-link"><strong>Équipe</strong></a></li>
+                <li><a href="annee.html" class="nav-link"><strong>Actualités</strong></a></li>
+                <li><a href="about.html#contact" class="nav-link yellow"><strong>Contact</strong></a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header id="about-header">
+        <h1>À propos de nous</h1>
+    </header>
+
+    <!-- Main Content -->
+    <main class="about-container">
+        <!-- Mission Section -->
+        <section id="mission" class="about-section">
+            <div class="section-header">
+                <i class="fas fa-bullseye icon"></i>
+                <h2>Notre Mission</h2>
+            </div>
+            <p>Offrir aux jeunes leaders des opportunités de développement du leadership en leur donnant la capacité de créer des changements positifs.</p>
+            <div class="mission-cards">
+                <div class="mission-card">
+                    <i class="fas fa-users icon"></i>
+                    <h3>Engagement</h3>
+                    <p>Impliquer les jeunes dans des projets communautaires significatifs</p>
+                </div>
+                <div class="mission-card">
+                    <i class="fas fa-lightbulb icon"></i>
+                    <h3>Innovation</h3>
+                    <p>Encourager des solutions créatives aux défis locaux</p>
+                </div>
+                <div class="mission-card">
+                    <i class="fas fa-globe icon"></i>
+                    <h3>Impact</h3>
+                    <p>Créer un changement positif durable dans notre communauté</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- History Section -->
+        <section  id="Historique" class="about-section">
+            <div class="section-header">
+                <i class="fas fa-history icon"></i>
+                <h2>Notre Histoire</h2>
+            </div>
+            <p>Fondée en 2020, notre JCI Sidi Hassine, en tant que membre du réseau mondial de la Jeune Chambre Internationale, a une riche histoire ancrée dans la promotion du leadership et du développement professionnel des jeunes.</p>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-date">2020</div>
+                    <div class="timeline-content">
+                        <h3>Fondation</h3>
+                        <p>Création officielle de JCI Sidi Hassine avec 15 membres fondateurs</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">2021</div>
+                    <div class="timeline-content">
+                        <h3>Premiers projets</h3>
+                        <p>Lancement des initiatives "Safe City" et "Go Green"</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">2022</div>
+                    <div class="timeline-content">
+                        <h3>Expansion</h3>
+                        <p>Doublement de nos membres et augmentation des activités</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Values Section -->
+        <section id="valeurs" class="about-section">
+            <div class="section-header">
+                <i class="fas fa-star icon"></i>
+                <h2>Nos Valeurs</h2>
+            </div>
+            <div class="values-grid">
+                <div class="value-card">
+                    <h3>Leadership</h3>
+                    <p>Développer le potentiel de leadership chez les jeunes</p>
+                </div>
+                <div class="value-card">
+                    <h3>Citoyenneté</h3>
+                    <p>Encourager l'engagement civique et social</p>
+                </div>
+                <div class="value-card">
+                    <h3>Entrepreneuriat</h3>
+                    <p>Stimuler l'esprit d'initiative et d'innovation</p>
+                </div>
+                <div class="value-card">
+                    <h3>Solidarité</h3>
+                    <p>Travailler ensemble pour le bien commun</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="about-section contact-section">
+            <div class="section-header">
+                <i class="fas fa-envelope icon"></i>
+                <h2>Contactez-nous</h2>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Adresse</h3>
+                            <p>Sidi Hssine, Tunis, Tunisie</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Email</h3>
+                            <div class="copy-wrapper">
+                                <span id="email-text">jcisidihassine@gmail.com</span>
+                                <button class="copy-btn" data-clipboard-target="#email-text" aria-label="Copier l'email">
+                                    <i class="far fa-copy"></i>
+                                </button>
+                                <span class="copy-notification">Copié!</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Téléphone</h3>
+                            <div class="copy-wrapper">
+                                <span id="phone-text">+216 50 340 512</span>
+                                <button class="copy-btn" data-clipboard-target="#phone-text" aria-label="Copier le numéro">
+                                    <i class="far fa-copy"></i>
+                                </button>
+                                <span class="copy-notification">Copié!</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                   
+                </div>
+                
+                <div class="social-media">
+                    <h3>Suivez-nous </h3>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/JCI.Sidi.Hassine" target="_blank" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://www.instagram.com/jcisidihassine/" target="_blank" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/company/jci-sidi-hassine" target="_blank" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" target="_blank" aria-label="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                    <div class="contact-map">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12790.123456789012!2d10.123456!3d36.789012!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzbCsDQ3JzIwLjQiTiAxMMKwMDcnMjguNSJF!5e0!3m2!1sfr!2stn!4v1234567890123!5m2!1sfr!2stn" 
+                                width="100%" height="200" style="border:0;" allowfullscreen="" loading="lazy" 
+                                referrerpolicy="no-referrer-when-downgrade" title="Localisation de JCI Sidi Hssin"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h6><strong>Organisation</strong></h6>
+                <ul>
+                    <li><a href="about.html#mission">Notre mission</a></li>
+                    <li><a href="about.html#values">Nos valeurs</a></li>
+                    <li><a href="about.html#history">Historique</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h6><strong>Espace Membre</strong></h6>
+                <ul>
+                    
+                    <li><a href="annee.html">Formations</a></li>
+                    <li><a href="annee.html">Événements</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h6><strong>Projets</strong></h6>
+                <ul>
+                    <li><a href="#">En cours</a></li>
+                    <li><a href="#">Réalisés</a></li>
+                    <li><a href="#">À venir</a></li>
+                </ul>
+            </div>
+        
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 JCI Sidi Hssin. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/clipboard.js/2.0.8/clipboard.min.js"></script>
+    <script>
+        // Initialisation de ClipboardJS
+        new ClipboardJS('.copy-btn');
+        
+        // Ajout d'une classe temporaire lors de la copie
+        document.querySelectorAll('.copy-btn').forEach(button => {
+            button.addEventListener('click', function() {
+                const notification = this.nextElementSibling;
+                this.classList.add('copied');
+                notification.style.opacity = '1';
+                notification.style.visibility = 'visible';
+                notification.style.top = '-35px';
+                
+                setTimeout(() => {
+                    this.classList.remove('copied');
+                    notification.style.opacity = '0';
+                    notification.style.visibility = 'hidden';
+                }, 2000);
+            });
+        });
+    </script>
+</body>
+</html>
